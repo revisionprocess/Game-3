@@ -1,0 +1,17 @@
+# Publishes the game: every push to main is copied to the gh-pages branch,
+# which GitHub Pages serves at https://revisionprocess.github.io/Game-3/
+name: Publish to GitHub Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: git push --force origin HEAD:gh-pages

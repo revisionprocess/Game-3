@@ -81,3 +81,7 @@ Difficulty target: a first-time player should struggle around levels 6–7, whil
 - Terrain is walls, trees and water. No traps or hazards; the Boredom fog is visual only.
 - Boards are always 9 × 11.
 - No music, by design.
+
+## Publishing
+
+The game is live at https://revisionprocess.github.io/Game-3/. Every push to `main` publishes it: the workflow in `.github/workflows/pages.yml` copies `main` to the `gh-pages` branch, which GitHub Pages serves. Don't edit `gh-pages` by hand.
