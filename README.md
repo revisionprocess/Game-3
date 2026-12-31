@@ -1,4 +1,6 @@
-# MushMash III: The Red Castle
+# Game 3
+
+**MushMash III: The Red Castle**
 
 *Every move matters.*
 
